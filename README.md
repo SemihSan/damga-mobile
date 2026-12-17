@@ -2,7 +2,7 @@
 
 Farklı kahvecilerden aldığın kahveler tek kartta birikir. Damga, bağımsız kafelerin ortak bir sadakat programına katılmasını sağlar.
 
-[Web sitesi](https://damgacoffe.com) · [App Store](https://apps.apple.com/tr/app/id6835103769) · [Google Play](https://play.google.com/store/apps/details?id=com.semihcankadioglu.damga) · [Teknik yazı](fis-onayi.md)
+[Web sitesi](https://damgacoffe.com) · [App Store](https://apps.apple.com/tr/app/id6835103769) · [Google Play](https://play.google.com/store/apps/details?id=com.semihcankadioglu.damga) · [Medium yazısı](https://medium.com/@semihcankadioglu/fi%C5%9Fi-onaylad%C4%B1m-ba%C4%9Flant%C4%B1-koptu-damgalar%C4%B1m-ne-oldu-bb9e159989c9)
 
 | Önce | Kasada | Onaydan sonra |
 |:---:|:---:|:---:|
@@ -37,6 +37,8 @@ Kampanya yayımlandığında bildirim yalnızca ilgili kafeyi takip eden ve kamp
 
 ## Bir bağlantı hatasını nasıl yorumlamalı?
 
-[Fişi onayladım, bağlantı koptu. Damgalarım ne oldu?](fis-onayi.md) yazısında geciken bir yanıtın, tamamlanmış bir satışı yeniden onaya açmasını nasıl önlediğimizi test örnekleriyle anlatıyoruz.
+[Fişi onayladım, bağlantı koptu. Damgalarım ne oldu?](https://medium.com/@semihcankadioglu/fi%C5%9Fi-onaylad%C4%B1m-ba%C4%9Flant%C4%B1-koptu-damgalar%C4%B1m-ne-oldu-bb9e159989c9) yazısında geciken bir yanıtın, tamamlanmış bir satışı yeniden onaya açmasını nasıl önlediğimizi test örnekleriyle anlatıyoruz.
+
+[Yazıyı GitHub’da oku](fis-onayi.md)
 
 Bu depo ürün tanıtımı ve teknik inceleme için hazırlanmıştır. Uygulamanın kaynak kodu kapalıdır.
